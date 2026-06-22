@@ -1,0 +1,27 @@
+# Scraped data — contains third-party PII (phone numbers, emails). Do not commit.
+listings.csv
+liked.csv
+archived.csv
+.seen_ids
+
+# Logs
+*.log
+scanner.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/

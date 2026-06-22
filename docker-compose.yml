@@ -1,0 +1,14 @@
+services:
+  viewer:
+    build: .
+    container_name: cl-viewer
+    ports:
+      - "8111:8111"
+    environment:
+      - DOCKER=1
+    volumes:
+      - ./listings.csv:/app/listings.csv
+      - ./liked.csv:/app/liked.csv
+      - ./archived.csv:/app/archived.csv
+      - ./.seen_ids:/app/.seen_ids
+    restart: unless-stopped
